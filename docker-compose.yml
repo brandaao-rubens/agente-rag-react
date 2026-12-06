@@ -1,0 +1,11 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file: .env
+    volumes:
+      - chroma:/app/data/chroma # o banco vetorial sobrevive entre execuções
+
+volumes:
+  chroma:

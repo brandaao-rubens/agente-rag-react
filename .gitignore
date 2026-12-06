@@ -1,0 +1,19 @@
+# Ambiente virtual e cache do Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Segredos (chave da API do Gemini)
+.env
+
+# Banco vetorial (recriado com: python scripts/indexar.py)
+data/chroma/
+
+# Sistema e editores
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,299 @@
+{
+  "resumo": {
+    "modelo": "gemini-2.5-flash",
+    "total": 15,
+    "acertos": 15,
+    "fatos": 15,
+    "fontes": 15,
+    "ferramentas": 15,
+    "juiz": 15
+  },
+  "resultados": [
+    {
+      "id": 1,
+      "categoria": "regulamento",
+      "pergunta": "Qual a nota mínima e a frequência mínima para ser aprovado em uma disciplina de curso presencial?",
+      "resposta": "Para ser aprovado em uma disciplina de curso presencial, o estudante deve obter nota final igual ou superior a 6,0 (seis) [RGCG, p. 25] e frequência mínima de 75% da carga horária de cada componente curricular [RGCG, p. 27].",
+      "fontes": [
+        "RGCG, p. 27",
+        "RGCG, p. 25"
+      ],
+      "ferramentas_usadas": [
+        "buscar_documentos"
+      ],
+      "fatos_ok": true,
+      "fonte_ok": true,
+      "ferramentas_ok": true,
+      "segundos": 1.8,
+      "acerto": true,
+      "juiz_ok": true,
+      "juiz_justificativa": "A resposta do assistente informa corretamente a nota mínima de 6,0 e a frequência mínima de 75% exigidas para aprovação."
+    },
+    {
+      "id": 2,
+      "categoria": "regulamento",
+      "pergunta": "Por quantos semestres, no máximo, posso trancar a matrícula?",
+      "resposta": "O trancamento de matrícula não poderá ocorrer por mais de 4 (quatro) semestres letivos, consecutivos ou alternados [RGCG, p. 24].",
+      "fontes": [
+        "RGCG, p. 24"
+      ],
+      "ferramentas_usadas": [
+        "buscar_documentos"
+      ],
+      "fatos_ok": true,
+      "fonte_ok": true,
+      "ferramentas_ok": true,
+      "segundos": 1.9,
+      "acerto": true,
+      "juiz_ok": true,
+      "juiz_justificativa": "A resposta do assistente informa corretamente o limite máximo de 4 semestres para o trancamento, estando de acordo com a norma da UFG."
+    },
+    {
+      "id": 3,
+      "categoria": "regulamento",
+      "pergunta": "Faltei a uma prova. Até quantos dias depois posso pedir segunda chamada?",
+      "resposta": "O estudante pode solicitar a segunda chamada de avaliação ao professor ou à unidade acadêmica responsável pelo componente curricular até **7 (sete) dias** após a data de realização da avaliação [RGCG, p. 26].",
+      "fontes": [
+        "RGCG, p. 26"
+      ],
+      "ferramentas_usadas": [
+        "buscar_documentos"
+      ],
+      "fatos_ok": true,
+      "fonte_ok": true,
+      "ferramentas_ok": true,
+      "segundos": 2.1,
+      "acerto": true,
+      "juiz_ok": true,
+      "juiz_justificativa": "A resposta do assistente está correta, pois informa o prazo exato de 7 dias após a data da avaliação conforme o RGCG."
+    },
+    {
+      "id": 4,
+      "categoria": "regulamento",
+      "pergunta": "O que acontece se eu reprovar por falta em todas as disciplinas do meu primeiro semestre na UFG?",
+      "resposta": "Você será excluído do quadro discente da UFG [RGCG, p. 34]. \n\nA regra estabelece que será excluído o estudante que for reprovado por falta em todos os componentes curriculares em que foi matriculado no semestre de ingresso, mesmo havendo o registro de aproveitamento de disciplinas ou módulos [RGCG, p. 34].",
+      "fontes": [
+        "RGCG, p. 34"
+      ],
+      "ferramentas_usadas": [
+        "buscar_documentos"
+      ],
+      "fatos_ok": true,
+      "fonte_ok": true,
+      "ferramentas_ok": true,
+      "segundos": 1.8,
+      "acerto": true,
+      "juiz_ok": true,
+      "juiz_justificativa": "A resposta do assistente está correta, pois informa a exclusão do quadro discente e ainda acrescenta detalhes pertinentes e corretos do RGCG."
+    },
+    {
+      "id": 5,
+      "categoria": "calendario",
+      "pergunta": "Quando começam e quando terminam as aulas do semestre 2026/1 da graduação?",
+      "resposta": "As aulas do semestre 2026/1 da graduação começam em **02/03/2026** e terminam em **04/07/2026** [Calendário 2026, p. 4].",
+      "fontes": [
+        "Calendário 2026, p. 4"
+      ],
+      "ferramentas_usadas": [
+        "buscar_documentos"
+      ],
+      "fatos_ok": true,
+      "fonte_ok": true,
+      "ferramentas_ok": true,
+      "segundos": 2.2,
+      "acerto": true,
+      "juiz_ok": true,
+      "juiz_justificativa": "O assistente informou corretamente as datas de início e término do semestre 2026/1 da graduação de acordo com a resposta esperada."
+    },
+    {
+      "id": 6,
+      "categoria": "calendario",
+      "pergunta": "Quantos dias letivos tem o semestre 2026/2 da graduação no câmpus da Cidade de Goiás?",
+      "resposta": "O semestre 2026/2 da graduação no câmpus da Cidade de Goiás tem **100 dias letivos** [Alteração do Calendário 2026, p. 3].",
+      "fontes": [
+        "Alteração do Calendário 2026, p. 3"
+      ],
+      "ferramentas_usadas": [
+        "buscar_documentos"
+      ],
+      "fatos_ok": true,
+      "fonte_ok": true,
+      "ferramentas_ok": true,
+      "segundos": 11.1,
+      "acerto": true,
+      "juiz_ok": true,
+      "juiz_justificativa": "O assistente informou corretamente o número de 100 dias letivos para o semestre 2026/2 no câmpus da Cidade de Goiás."
+    },
+    {
+      "id": 7,
+      "categoria": "calendario",
+      "pergunta": "Por que as atividades acadêmicas da UFG foram suspensas em 23 de outubro de 2026?",
+      "resposta": "As atividades acadêmicas dos cursos de graduação e de pós-graduação da UFG foram suspensas em 23 de outubro de 2026 em todos os campi devido a eleições [Alteração do Calendário 2026, p. 1].",
+      "fontes": [
+        "Alteração do Calendário 2026, p. 1"
+      ],
+      "ferramentas_usadas": [
+        "buscar_documentos"
+      ],
+      "fatos_ok": true,
+      "fonte_ok": true,
+      "ferramentas_ok": true,
+      "segundos": 1.8,
+      "acerto": true,
+      "juiz_ok": true,
+      "juiz_justificativa": "A resposta do assistente está correta e menciona o motivo principal das eleições, conforme previsto no calendário."
+    },
+    {
+      "id": 8,
+      "categoria": "calendario",
+      "pergunta": "Em que datas acontece o 23º CONPEEX e esses dias contam como dias letivos?",
+      "resposta": "O 23º CONPEEX (Congresso de Pesquisa, Ensino e Extensão) acontece de **9 a 13 de novembro de 2026** [Calendário 2026, p. 16]. \n\nSim, esses dias contam como **dias letivos** [Calendário 2026, p. 2, 16].",
+      "fontes": [
+        "Calendário 2026, p. 16",
+        "Calendário 2026, p. 2"
+      ],
+      "ferramentas_usadas": [
+        "buscar_documentos"
+      ],
+      "fatos_ok": true,
+      "fonte_ok": true,
+      "ferramentas_ok": true,
+      "segundos": 2.2,
+      "acerto": true,
+      "juiz_ok": true,
+      "juiz_justificativa": "A resposta do assistente informou corretamente as datas de 9 a 13 de novembro de 2026 e confirmou que contam como dias letivos, correspondendo totalmente à expectativa."
+    },
+    {
+      "id": 9,
+      "categoria": "calendario",
+      "pergunta": "Quando começa o semestre 2027/1 da graduação e quantos dias letivos ele terá?",
+      "resposta": "O semestre 2027/1 da graduação começa no dia 03/03/2027 e terá 105 dias letivos [Calendário 2027, p. 4].",
+      "fontes": [
+        "Calendário 2027, p. 4"
+      ],
+      "ferramentas_usadas": [
+        "buscar_documentos"
+      ],
+      "fatos_ok": true,
+      "fonte_ok": true,
+      "ferramentas_ok": true,
+      "segundos": 1.6,
+      "acerto": true,
+      "juiz_ok": true,
+      "juiz_justificativa": "A resposta do assistente está correta, informando a data de início e a quantidade exata de dias letivos para o semestre 2027/1."
+    },
+    {
+      "id": 10,
+      "categoria": "calendario",
+      "pergunta": "Os dias de jogos da Seleção Brasileira na Copa do Mundo Feminina de 2027 serão feriado na UFG?",
+      "resposta": "Os dias de jogos da Seleção Brasileira na Copa do Mundo Feminina da FIFA 2027 só serão observados como feriados na UFG se forem declarados como feriados nacionais em ato da União [Calendário 2027, p. 2].",
+      "fontes": [
+        "Calendário 2027, p. 2"
+      ],
+      "ferramentas_usadas": [
+        "buscar_documentos"
+      ],
+      "fatos_ok": true,
+      "fonte_ok": true,
+      "ferramentas_ok": true,
+      "segundos": 2.1,
+      "acerto": true,
+      "juiz_ok": true,
+      "juiz_justificativa": "A resposta do assistente está correta e aborda o essencial ao mencionar que os jogos só serão feriados se houver declaração por ato da União."
+    },
+    {
+      "id": 11,
+      "categoria": "feriados",
+      "pergunta": "Em que dia da semana cai o feriado de Tiradentes em 2027?",
+      "resposta": "O feriado de Tiradentes em 2027 cai em uma quarta-feira (BrasilAPI).",
+      "fontes": [],
+      "ferramentas_usadas": [
+        "feriados_nacionais"
+      ],
+      "fatos_ok": true,
+      "fonte_ok": true,
+      "ferramentas_ok": true,
+      "segundos": 1.6,
+      "acerto": true,
+      "juiz_ok": true,
+      "juiz_justificativa": "A resposta do assistente está correta e informa o dia da semana esperado para o feriado de Tiradentes em 2027."
+    },
+    {
+      "id": 12,
+      "categoria": "combinada",
+      "pergunta": "Quais feriados nacionais caem durante o semestre 2026/2 da graduação?",
+      "resposta": "O semestre 2026/2 da graduação da UFG ocorre de 10/08/2026 a 12/12/2026 [Calendário 2026, p. 4]. \n\nOs feriados nacionais que caem nesse período são:\n\n* **07/09/2026** (segunda-feira) – Independência do Brasil (BrasilAPI)\n* **12/10/2026** (segunda-feira) – Nossa Senhora Aparecida (BrasilAPI)\n* **02/11/2026** (segunda-feira) – Finados (BrasilAPI)\n* **15/11/2026** (domingo) – Proclamação da República (BrasilAPI)\n* **20/11/2026** (sexta-feira) – Dia da Consciência Negra (BrasilAPI)",
+      "fontes": [
+        "Calendário 2026, p. 4"
+      ],
+      "ferramentas_usadas": [
+        "buscar_documentos",
+        "feriados_nacionais"
+      ],
+      "fatos_ok": true,
+      "fonte_ok": true,
+      "ferramentas_ok": true,
+      "segundos": 3.5,
+      "acerto": true,
+      "juiz_ok": true,
+      "juiz_justificativa": "A resposta do assistente está correta, pois informa o período correto do semestre e lista exatamente todos os feriados nacionais esperados, com os dias da semana adicionados para maior clareza."
+    },
+    {
+      "id": 13,
+      "categoria": "combinada",
+      "pergunta": "Quais feriados nacionais caem em dia útil (segunda a sexta) durante o semestre 2027/1 da graduação?",
+      "resposta": "Durante o semestre 2027/1 da graduação (de 03/03/2027 a 08/07/2027) [Calendário 2027, p. 4], os seguintes feriados nacionais caem em dias úteis (segunda a sexta-feira):\n\n* **26/03/2027** (sexta-feira): Sexta-feira Santa (Paixão de Cristo) [Calendário 2027, p. 11] (BrasilAPI)\n* **21/04/2027** (quarta-feira): Tiradentes (BrasilAPI)\n* **27/05/2027** (quinta-feira): Corpus Christi (BrasilAPI)\n\n*(Nota: O feriado de 01/05/2027, Dia do Trabalho, cai em um sábado e não foi incluído).*",
+      "fontes": [
+        "Calendário 2027, p. 4",
+        "Calendário 2027, p. 11"
+      ],
+      "ferramentas_usadas": [
+        "buscar_documentos",
+        "feriados_nacionais"
+      ],
+      "fatos_ok": true,
+      "fonte_ok": true,
+      "ferramentas_ok": true,
+      "segundos": 9.7,
+      "acerto": true,
+      "juiz_ok": true,
+      "juiz_justificativa": "O assistente informou corretamente todos os feriados nacionais que caem em dias úteis durante o semestre 2027/1 da UFG, além de mencionar corretamente o feriado que cai no sábado."
+    },
+    {
+      "id": 14,
+      "categoria": "combinada",
+      "pergunta": "A BrasilAPI lista o Carnaval de 2027 como feriado nacional. Como esses dias aparecem no calendário acadêmico da UFG de 2027?",
+      "resposta": "No calendário acadêmico da UFG de 2027, os dias de Carnaval aparecem da seguinte forma:\n\n* **08 de fevereiro de 2027**: Ponto facultativo (Carnaval) [Calendário 2027, p. 10].\n* **09 de fevereiro de 2027**: Ponto facultativo (Carnaval) [Calendário 2027, p. 10].\n* **10 de fevereiro de 2027**: Ponto facultativo até às 14h (Quarta-feira de Cinzas) [Calendário 2027, p. 10].",
+      "fontes": [
+        "Calendário 2027, p. 10"
+      ],
+      "ferramentas_usadas": [
+        "buscar_documentos"
+      ],
+      "fatos_ok": true,
+      "fonte_ok": true,
+      "ferramentas_ok": true,
+      "segundos": 12.3,
+      "acerto": true,
+      "juiz_ok": true,
+      "juiz_justificativa": "A resposta do assistente está correta e completa, informando corretamente os dias de ponto facultativo do Carnaval e o horário da Quarta-feira de Cinzas na UFG."
+    },
+    {
+      "id": 15,
+      "categoria": "fora_do_escopo",
+      "pergunta": "Qual o valor da bolsa de assistência estudantil da UFG?",
+      "resposta": "Não encontrei a informação sobre o valor da bolsa de assistência estudantil nos documentos consultados (Regulamento Geral dos Cursos de Graduação e Calendários Acadêmicos de 2026 e 2027).",
+      "fontes": [],
+      "ferramentas_usadas": [
+        "buscar_documentos"
+      ],
+      "fatos_ok": true,
+      "fonte_ok": true,
+      "ferramentas_ok": true,
+      "segundos": 2.3,
+      "acerto": true,
+      "juiz_ok": true,
+      "juiz_justificativa": "O assistente informou corretamente que a informação não estava disponível nos documentos consultados, sem inventar valores."
+    }
+  ]
+}

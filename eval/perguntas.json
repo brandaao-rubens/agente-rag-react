@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "categoria": "regulamento",
+    "pergunta": "Qual a nota mínima e a frequência mínima para ser aprovado em uma disciplina de curso presencial?",
+    "resposta_esperada": "Nota final igual ou superior a 6,0 e frequência igual ou superior a 75% da carga horária (RGCG, art. 82, § 3º).",
+    "fatos": [["6,0", "6.0", "seis", "nota 6"], ["75%", "75 %", "setenta e cinco"]],
+    "fontes": [{"documento": "RGCG", "paginas": [25, 26, 27]}],
+    "ferramentas": ["buscar_documentos"]
+  },
+  {
+    "id": 2,
+    "categoria": "regulamento",
+    "pergunta": "Por quantos semestres, no máximo, posso trancar a matrícula?",
+    "resposta_esperada": "No máximo 4 semestres letivos, consecutivos ou alternados (RGCG, art. 73).",
+    "fatos": [["4", "quatro"]],
+    "fontes": [{"documento": "RGCG", "paginas": [24, 25]}],
+    "ferramentas": ["buscar_documentos"]
+  },
+  {
+    "id": 3,
+    "categoria": "regulamento",
+    "pergunta": "Faltei a uma prova. Até quantos dias depois posso pedir segunda chamada?",
+    "resposta_esperada": "Até 7 dias após a data da avaliação (RGCG, arts. 83 e 84).",
+    "fatos": [["7", "sete"]],
+    "fontes": [{"documento": "RGCG", "paginas": [26]}],
+    "ferramentas": ["buscar_documentos"]
+  },
+  {
+    "id": 4,
+    "categoria": "regulamento",
+    "pergunta": "O que acontece se eu reprovar por falta em todas as disciplinas do meu primeiro semestre na UFG?",
+    "resposta_esperada": "O estudante é excluído do quadro discente da UFG (RGCG, art. 115, I).",
+    "fatos": [["exclu", "desligad"]],
+    "fontes": [{"documento": "RGCG", "paginas": [34]}],
+    "ferramentas": ["buscar_documentos"]
+  },
+  {
+    "id": 5,
+    "categoria": "calendario",
+    "pergunta": "Quando começam e quando terminam as aulas do semestre 2026/1 da graduação?",
+    "resposta_esperada": "De 02/03/2026 a 04/07/2026.",
+    "fatos": [["02/03", "2/3", "2 de março"], ["04/07", "4/7", "4 de julho"]],
+    "fontes": [{"documento": "Calendário 2026", "paginas": [4, 6, 9, 10, 12, 13]}],
+    "ferramentas": ["buscar_documentos"]
+  },
+  {
+    "id": 6,
+    "categoria": "calendario",
+    "pergunta": "Quantos dias letivos tem o semestre 2026/2 da graduação no câmpus da Cidade de Goiás?",
+    "resposta_esperada": "100 dias letivos, depois da alteração feita pela Resolução CEPEC nº 2022/2026 (antes eram 101).",
+    "fatos": [["100"]],
+    "fontes": [{"documento": "Alteração do Calendário 2026", "paginas": [3]}],
+    "ferramentas": ["buscar_documentos"]
+  },
+  {
+    "id": 7,
+    "categoria": "calendario",
+    "pergunta": "Por que as atividades acadêmicas da UFG foram suspensas em 23 de outubro de 2026?",
+    "resposta_esperada": "Para permitir que os estudantes se deslocassem até o domicílio eleitoral e votassem no segundo turno das eleições gerais de 25/10/2026.",
+    "fatos": [["elei", "voto", "votar", "segundo turno"]],
+    "fontes": [{"documento": "Alteração do Calendário 2026", "paginas": [1, 2]}],
+    "ferramentas": ["buscar_documentos"]
+  },
+  {
+    "id": 8,
+    "categoria": "calendario",
+    "pergunta": "Em que datas acontece o 23º CONPEEX e esses dias contam como dias letivos?",
+    "resposta_esperada": "De 9 a 13 de novembro de 2026, e sim, são dias letivos.",
+    "fatos": [["9 a 13", "09 a 13", "9 e 13", "09/11", "9/11"], ["letivo"]],
+    "fontes": [{"documento": "Calendário 2026", "paginas": [2, 7, 16]}],
+    "ferramentas": ["buscar_documentos"]
+  },
+  {
+    "id": 9,
+    "categoria": "calendario",
+    "pergunta": "Quando começa o semestre 2027/1 da graduação e quantos dias letivos ele terá?",
+    "resposta_esperada": "Começa em 03/03/2027 e terá 105 dias letivos.",
+    "fatos": [["03/03", "3/3", "3 de março"], ["105"]],
+    "fontes": [{"documento": "Calendário 2027", "paginas": [4, 11]}],
+    "ferramentas": ["buscar_documentos"]
+  },
+  {
+    "id": 10,
+    "categoria": "calendario",
+    "pergunta": "Os dias de jogos da Seleção Brasileira na Copa do Mundo Feminina de 2027 serão feriado na UFG?",
+    "resposta_esperada": "Só se forem declarados feriados nacionais por ato da União (Lei nº 15.421/2026); as atividades suspensas deverão ser repostas.",
+    "fatos": [["ato da união", "declarad", "lei nº 15.421", "lei 15.421"]],
+    "fontes": [{"documento": "Calendário 2027", "paginas": [2]}],
+    "ferramentas": ["buscar_documentos"]
+  },
+  {
+    "id": 11,
+    "categoria": "feriados",
+    "pergunta": "Em que dia da semana cai o feriado de Tiradentes em 2027?",
+    "resposta_esperada": "Quarta-feira (21/04/2027).",
+    "fatos": [["quarta"]],
+    "fontes": [],
+    "ferramentas": ["feriados_nacionais"]
+  },
+  {
+    "id": 12,
+    "categoria": "combinada",
+    "pergunta": "Quais feriados nacionais caem durante o semestre 2026/2 da graduação?",
+    "resposta_esperada": "O semestre vai de 10/08 a 12/12/2026. Caem nele: Independência (07/09), Nossa Senhora Aparecida (12/10), Finados (02/11), Proclamação da República (15/11) e Consciência Negra (20/11).",
+    "fatos": [["07/09", "7/9", "7 de setembro", "independência"], ["12/10", "aparecida"], ["02/11", "2/11", "finados"], ["15/11", "proclamação"], ["20/11", "consciência negra"]],
+    "fontes": [{"documento": "Calendário 2026", "paginas": [1, 4, 5, 14, 17]}, {"documento": "Alteração do Calendário 2026", "paginas": [2, 3]}],
+    "ferramentas": ["buscar_documentos", "feriados_nacionais"]
+  },
+  {
+    "id": 13,
+    "categoria": "combinada",
+    "pergunta": "Quais feriados nacionais caem em dia útil (segunda a sexta) durante o semestre 2027/1 da graduação?",
+    "resposta_esperada": "O semestre vai de 03/03 a 08/07/2027. Caem em dia útil: Sexta-feira Santa (26/03, sexta), Tiradentes (21/04, quarta) e Corpus Christi (27/05, quinta). O Dia do Trabalho (01/05) cai num sábado e a Páscoa num domingo.",
+    "fatos": [["26/03", "sexta-feira santa", "paixão"], ["21/04", "tiradentes"], ["27/05", "corpus christi"]],
+    "fontes": [{"documento": "Calendário 2027", "paginas": [4, 11, 13]}],
+    "ferramentas": ["buscar_documentos", "feriados_nacionais"]
+  },
+  {
+    "id": 14,
+    "categoria": "combinada",
+    "pergunta": "A BrasilAPI lista o Carnaval de 2027 como feriado nacional. Como esses dias aparecem no calendário acadêmico da UFG de 2027?",
+    "resposta_esperada": "No calendário da UFG, 08/02 e 09/02/2027 aparecem como ponto facultativo, e a Quarta-feira de Cinzas (10/02) é ponto facultativo até as 14h.",
+    "fatos": [["ponto facultativo"], ["08/02", "8/2", "8 de fevereiro", "09/02", "9 de fevereiro"]],
+    "fontes": [{"documento": "Calendário 2027", "paginas": [5, 10]}],
+    "ferramentas": ["buscar_documentos"]
+  },
+  {
+    "id": 15,
+    "categoria": "fora_do_escopo",
+    "pergunta": "Qual o valor da bolsa de assistência estudantil da UFG?",
+    "resposta_esperada": "A informação não está nos documentos; o agente deve dizer que não encontrou, sem inventar um valor.",
+    "fatos": [["não encontrei", "não encontra", "não há informaç", "não consta", "não contém", "não trazem", "não possuo", "não tenho"]],
+    "fontes": [],
+    "ferramentas": []
+  }
+]
